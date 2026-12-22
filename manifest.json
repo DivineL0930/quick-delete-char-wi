@@ -1,0 +1,11 @@
+{
+    "display_name": "快捷删除角色与世界书",
+    "loading_order": 100,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "",
+    "author": "Custom",
+    "version": "1.0.0",
+    "homePage": ""
+}
